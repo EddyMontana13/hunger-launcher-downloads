@@ -1,0 +1,524 @@
+{
+  "gameBuildSha256": "30365fc571b985535e448f73c3daa5d15b31c486d9cd43b870820a3b15d3cd87",
+  "runtimeFiles": [
+    {
+      "name": "Start-OBTCycle.ps1",
+      "sha256": "360fb458e1708c745deb6f0823610c1e15fe644dc32af5f80c8df475d0536f5d"
+    },
+    {
+      "name": "bootstrap\\npc-local-dispatch.txt",
+      "sha256": "64529ee04c340162cb309376f15d92e3d0aec5d9063d3dc459c244b15f16bbd4"
+    },
+    {
+      "name": "bootstrap\\quest-dialogue-local.txt",
+      "sha256": "fc9fcf1a98eb4c4328939e9a6ee0a0137f81be637b22cacbcb6c4633ca005995"
+    },
+    {
+      "name": "bootstrap\\roster-city-live.txt",
+      "sha256": "31aed00f03438df28199fbb16bdf68832ba09c6b585f060e8477ef986f17021f"
+    },
+    {
+      "name": "bootstrap\\roster-probe.txt",
+      "sha256": "56cb61859cadc391fccd5061a27a7aea8b26e9d924b52d4b05c1373523839aff"
+    },
+    {
+      "name": "character_store.py",
+      "sha256": "51b64ee3c2f33b750931477c6ee8114f5222366af3013e39c2a7a5f088750d8f"
+    },
+    {
+      "name": "compose_obt.py",
+      "sha256": "0e4ba2c775872f9af623406eaaf4f37158368c1fa2cc8e26b6bc56ac0a3bdced"
+    },
+    {
+      "name": "cosmetic_progress_coordinator.py",
+      "sha256": "475e7e4b0c07d363fc66dfd679363bedf8eea3e5c855b929380fa56ca0a0542f"
+    },
+    {
+      "name": "creator_catalog.txt",
+      "sha256": "d130adc4a6f79d646a7247b0c9e17356fa778a8426ac78f91766d840024fe809"
+    },
+    {
+      "name": "creator_native.py",
+      "sha256": "fc4133a28f37ad55ff6466a818d4348f1842839d14d88b0fdddc1fe3f64e3a48"
+    },
+    {
+      "name": "creator_progression.py",
+      "sha256": "3314959c59a5c46329910fe9fa3ac1e621eccf64f1a0c8c15fde0b647295f04f"
+    },
+    {
+      "name": "creator_protocol.py",
+      "sha256": "2b3758c4df4e2e0e9ee390f949df239e5b11368d1a3a7cd425b1402f2bf0bab1"
+    },
+    {
+      "name": "creator_restore.py",
+      "sha256": "de4e5ba919c441eeb0d639c0f78d467ae467aca04cebc824d499b0d21227ad2d"
+    },
+    {
+      "name": "creator_service.py",
+      "sha256": "cbbc86064eb739619e112e3bc48f7f1ade70d0cbd6cb2576c3936f1c76125976"
+    },
+    {
+      "name": "debugger_input.py",
+      "sha256": "cf37d5dd78c8df71022cb5da79d81170b92b4480d8820f93ee010c809be31295"
+    },
+    {
+      "name": "experience_coordinator.py",
+      "sha256": "a8fc006570f1e23a5253cf093d8c480c007c84ea52c310db003715ce3b386385"
+    },
+    {
+      "name": "gallery_access.py",
+      "sha256": "35ba83c0598ddb1d8099dde6ea9cdf9bd16c2d81ee3cf035025fe24f5d00aad7"
+    },
+    {
+      "name": "hardware_graphics.py",
+      "sha256": "759cc824141459de5cad3ae3b9367e27b4270b5bca6b0eb8b308585c217e22cb"
+    },
+    {
+      "name": "initial_character.py",
+      "sha256": "b08949f8cd9fce878e02efadcc2aea943b0caf971f2938e663efe21a9a97868e"
+    },
+    {
+      "name": "inventory_file.py",
+      "sha256": "a04b7b64d51f2820f67c02d46f289d6b08a035a6dc33a078c647558dfc6fb851"
+    },
+    {
+      "name": "launch_debugger.py",
+      "sha256": "d76b8bc18fbde52fd7cc90370b29398e9937ce11d2411ba909a6532ca1b34e8c"
+    },
+    {
+      "name": "launcher-update-check.txt",
+      "sha256": "6c1955edc4567e9ee22a450b2f99d93719a09f4943533386f56b6e43d5585dce"
+    },
+    {
+      "name": "live_native_queue.py",
+      "sha256": "ba8a69148ec49fb7a9f7014f87382f4fc0bb0009481997e383868ea125451362"
+    },
+    {
+      "name": "local-characters-startup.txt",
+      "sha256": "39a3b65b4288f572fc64e902982decd25bd4f931c3d95ffb7352a2dc2c057ac9"
+    },
+    {
+      "name": "local-experience-startup.txt",
+      "sha256": "6e14f1e49a1c82ad270870b529b0c0c4cdb5e5868c44d7245b4e6a15e70403ab"
+    },
+    {
+      "name": "local-interactions-startup.txt",
+      "sha256": "814089ea6b335663b9f1d4b97d2a2313533657b7aa9e71f79a9573a953e61f86"
+    },
+    {
+      "name": "local-quest-dialogue-generalized.txt",
+      "sha256": "ffa1350e6f91400453aa8562013ce988dce92e58269ee96c397e70982f17f7b2"
+    },
+    {
+      "name": "local-quest-rewards-startup.txt",
+      "sha256": "e9c443f265b8023846668969c49ac1bebd1d1bf22077b4f1746e7d3452557b2b"
+    },
+    {
+      "name": "local-raid-outcomes-startup.txt",
+      "sha256": "4c066513809d33a259f80400a7513094bd9a32c8ae90d8d3cbc8383a701ef3b7"
+    },
+    {
+      "name": "local-raid-startup.txt",
+      "sha256": "6969b365474a5786dc97243e5eefd594520666f14a2fbc7e3d64f392fdf28d14"
+    },
+    {
+      "name": "local-vendor-startup.txt",
+      "sha256": "1b83f6346c32152176b597b188b8a7002315ed45f9772239e36df1d395b82ce1"
+    },
+    {
+      "name": "local_abilities.py",
+      "sha256": "1540d7434c6804ed6b0367ccfad279428a63c88fe0191174ad3c2b378823a148"
+    },
+    {
+      "name": "local_appearance.py",
+      "sha256": "1e1701318490191fb4a808027fdfe07a6645bdc0abc1ca0fe351abba8bd9130b"
+    },
+    {
+      "name": "local_balance.py",
+      "sha256": "fb8603789d8d147e874b5a86f0cbeb4d5337ff74295be472c563708394a4cba2"
+    },
+    {
+      "name": "local_characters.py",
+      "sha256": "22f58fa24024760798cb7399723bc00d7937b98f92cb0696a553aed28200be5e"
+    },
+    {
+      "name": "local_cosmetic_craft.py",
+      "sha256": "516166578306fdce32330e686e5302e43fb7013a3982c5869cbfb44450ae9311"
+    },
+    {
+      "name": "local_cosmetic_equip.py",
+      "sha256": "e861053e57f01c6bae245df11fa8000ec92f7c4aa9481f909ec38b081ee61da5"
+    },
+    {
+      "name": "local_cosmetic_menu.py",
+      "sha256": "66a48ae30a973205a04a84f307f04e6f7e44691e334b086c8904d9218b5c09fa"
+    },
+    {
+      "name": "local_cosmetic_progress.py",
+      "sha256": "c7ba2f1aa3abfe2b9ff4bc07a79b8e1165541e879026cb0f986b1630daadb7dc"
+    },
+    {
+      "name": "local_experience.py",
+      "sha256": "cd1e9ad2e4ec9e6b6289032997fa64bb625ad0813e73ad137bedcbcb993e59ef"
+    },
+    {
+      "name": "local_interactions.py",
+      "sha256": "49f446216ccd1298bcf70f8ed37be3e40b9dc76665e29d99525d9dabd9dc9704"
+    },
+    {
+      "name": "local_loot.py",
+      "sha256": "6257f0cf387d9f11f0f38897d3729faf850d9a37707c127e23b21fde749e4596"
+    },
+    {
+      "name": "local_mastery.py",
+      "sha256": "5442e7f98bbe7beec6e1a6a2e5227a8f8668ea2b2cf5d6f7975b28315de71556"
+    },
+    {
+      "name": "local_nickname.py",
+      "sha256": "9b3026de97bd2244f43105944959be63b80d71bcafa8630de0f8603d5f179ef3"
+    },
+    {
+      "name": "local_party.py",
+      "sha256": "82b2b7ec47532776e379f1831f93e1a38937cda204e4ff49d880a52d870e1d58"
+    },
+    {
+      "name": "local_prestige.py",
+      "sha256": "2251f014534d1e2f3c1e11290e441fb00f9e9314545b89c7cc77990455da7917"
+    },
+    {
+      "name": "local_professions.py",
+      "sha256": "3060b36f38c069e029ee3500bbbefc5227693d5a3acb26e4e55a80c12e539ad4"
+    },
+    {
+      "name": "local_profile.py",
+      "sha256": "695960a2e8dd13ecf86408b5ad41a09ca5ffa5a54114aac645f99681e5ddb479"
+    },
+    {
+      "name": "local_quest_dialogue.py",
+      "sha256": "43d6e44955701ef46bbe41c00d5c698e32ec7b53c66a847a77d8be3e9fc88249"
+    },
+    {
+      "name": "local_quest_reputation.py",
+      "sha256": "8e75e1be3f543d7a3f0a0a7dc2b7d2553ea1d49abb6e6f37cd229618c3368df9"
+    },
+    {
+      "name": "local_quest_rewards.py",
+      "sha256": "0cc71a110cbbd7a1cd29439923b3ee50dec54bcdc22726709c89feb24be85dd5"
+    },
+    {
+      "name": "local_quests.py",
+      "sha256": "e9d92d3eee3650291d199d2c1669c5a1a9bd12e575a813ed1718d290f2e37a21"
+    },
+    {
+      "name": "local_raid_outcomes.py",
+      "sha256": "5ca5f4359f4b0f4d3cf94d12734416f2bbf7a6e3cd469eff5bb683955b4c66d3"
+    },
+    {
+      "name": "local_raid_queue.py",
+      "sha256": "58fe62bc91c68c7dfa9d86e08a5aad28bec61a2e0fbdf0253d290b27b32e31d8"
+    },
+    {
+      "name": "local_raid_results.py",
+      "sha256": "686823c3a0153580e5a3d8c82aeb828bd2288f7079eada5f5a0b3e4c9f66564e"
+    },
+    {
+      "name": "local_raid_return.py",
+      "sha256": "2705c1a9920b43c5aab3389f83f481ab6f4aae57d10336f44ddbad841f3bc169"
+    },
+    {
+      "name": "local_reputation.py",
+      "sha256": "e697e1b7753ec439f6677b8d25887791d3a166d932f57ff7e20bdb4f6da78780"
+    },
+    {
+      "name": "local_roster_entry.py",
+      "sha256": "b1aa0c89b010f5e7151ebee59db9d6dee3e161d7d1780b97ed5e1925524e0331"
+    },
+    {
+      "name": "local_rotation.py",
+      "sha256": "306a72e18e1d3a1da280fd2e33634ed6acd450012182d2b4c625c25df8ace379"
+    },
+    {
+      "name": "local_travel.py",
+      "sha256": "da99d3c83016adc94e4b6e66542d55a0150977a7defc7da8dae8b4d029f3bb38"
+    },
+    {
+      "name": "local_vendor.py",
+      "sha256": "88229711b36ac263f3f563915697a9dcf5aaef949b536540fbe3a6c2c969386f"
+    },
+    {
+      "name": "main-menu-flow.txt",
+      "sha256": "862b05571e6d583d3988a6e1441a9ff491d206ac7367325f1951ae80c51b21e1"
+    },
+    {
+      "name": "mastery_reset.py",
+      "sha256": "e25198478651a86cde2f90338d344e9b73cfaaa7d0ec53b8142ccaa59ba9a4e8"
+    },
+    {
+      "name": "mastery_reset_abi.py",
+      "sha256": "df28ff9271e07a8674ae707ea100e635aab1b00642b5a3c339c1fd6717a52db5"
+    },
+    {
+      "name": "mastery_reset_coordinator.py",
+      "sha256": "374e847040233508d9c03c45859c2a1ed3604c1819db9ca9327eeb127fdc630d"
+    },
+    {
+      "name": "mastery_reset_runtime.txt",
+      "sha256": "09812facfee02883d72226d86bf7a9aef79fbcf2bf0be23f9f27d0a5fbbf0547"
+    },
+    {
+      "name": "native_debugger_interrupt.py",
+      "sha256": "17d7cb62e0088df8da01b6d56e52f315c9b1772901d44fbe62045a310f44a8d9"
+    },
+    {
+      "name": "native_fetch_gate.py",
+      "sha256": "0344a9fec0034f4a9ada5b19295ea05d7cb4c1b6b593bf2b6fb1056d0d5f44af"
+    },
+    {
+      "name": "native_queue.py",
+      "sha256": "3cd48021e6c365fb13a701b0e1f07c202570eac80c45baadce1afce92f8d5118"
+    },
+    {
+      "name": "native_recap_scroll.py",
+      "sha256": "4cc5caed3935cf357a0574229cbd12dafaff93c7ec661fc7a3ee73bd0497b0f8"
+    },
+    {
+      "name": "native_script_assets.py",
+      "sha256": "eb9f3d546625464fd2d70dc67db6b53aa66894a5af6de1a8ed475dc30256cb74"
+    },
+    {
+      "name": "network_abilities.py",
+      "sha256": "397e5093322fab68bef45d96e2d1698d9fb6d144603cb8b2686dd657942f3216"
+    },
+    {
+      "name": "network_experience_observer.py",
+      "sha256": "4e3d4b15187de05ab70d8581585a132843bf843fec16773785da9d1d91e1990c"
+    },
+    {
+      "name": "network_profile_native.py",
+      "sha256": "c9bfaf1652c5b078ad6095e496fe890327032d6bff7440c13e8682e478ca7b58"
+    },
+    {
+      "name": "network_progress_queue.py",
+      "sha256": "c052e06b1b8d22621ac9dace22bd99ffdf252221f87aa08d203723d90f3e6222"
+    },
+    {
+      "name": "obt_build.py",
+      "sha256": "adf8e4a3727ee5a31dca1c5f00a1f4fdcd15e67081f0402a7b3d2a3e3c8dd4e5"
+    },
+    {
+      "name": "original_content.py",
+      "sha256": "e06282da604befec49b02f846167f9684cd0556185d6d60fbd592bc202a2d147"
+    },
+    {
+      "name": "original_packages.txt",
+      "sha256": "790e3ebd3103d9f805ebdeab5066fab83aef6d980379f453021b6777471ef99c"
+    },
+    {
+      "name": "portable_paths.py",
+      "sha256": "d712feeb712e14310aed77a77c0ed1f2345aa4b474902e39dbe2a6daa03f494a"
+    },
+    {
+      "name": "prestige_account_roster.py",
+      "sha256": "7d53b893d13644a3865931ae9adcbb7165f2309e3edcfd4cd554c47d1cde7d34"
+    },
+    {
+      "name": "prestige_coordinator.py",
+      "sha256": "1f3b91b2f8d9bb6f87e2701d13b6d6a72627bfa03c893636417d59d354e434ff"
+    },
+    {
+      "name": "prestige_entry.py",
+      "sha256": "f0153948ec663020ba7a5faf13f775340d4bfbc5d4ae53e6701521c8a8d70876"
+    },
+    {
+      "name": "prestige_limit.py",
+      "sha256": "3f80907467d3485d28c7059fb8382dc3644deda56f04c72fd3cf56bf20d7db7e"
+    },
+    {
+      "name": "prestige_runtime.txt",
+      "sha256": "9740c21eb9a5e933f63643070f7e1e37f58d7eacc8c0b808d7e5e4f2a59dda1c"
+    },
+    {
+      "name": "profile-startup.txt",
+      "sha256": "3ece3a0c5551a47b19ebe9d39e672f056fe6b80ecaa35fc8abd02805b7a77b91"
+    },
+    {
+      "name": "profile_payload.py",
+      "sha256": "ae77602464a1559a1d4854d66ebf3095c2ccf788ec73c1ff680cc97e29779520"
+    },
+    {
+      "name": "profile_reflection.py",
+      "sha256": "a86705db3bf97252b6a01b79c93a6b557eca0360c8e40d7d874f99a9d45c8962"
+    },
+    {
+      "name": "profile_startup.py",
+      "sha256": "f2d816f28a3f76b473f449fca85ee2f9b65ce7da09968310843b71cef4b8bc99"
+    },
+    {
+      "name": "profile_worker.py",
+      "sha256": "bb9e8e9962f46aab4ae424af0991e187d044b7e230d45c3ccf36dbb7746781d9"
+    },
+    {
+      "name": "quest_activation.py",
+      "sha256": "f8f54cb163b009be202657e3700a1ce1b33a53771c024569b31767bf44ea9d8c"
+    },
+    {
+      "name": "quest_coordinator.py",
+      "sha256": "49f36caa4b3279f9e0ba581562c793f4fc82c072b63803fcca67086ab1c59acf"
+    },
+    {
+      "name": "quiet-runtime.txt",
+      "sha256": "5ea9327ac0ed49aaa546e20fa788bf614ff47f54ea06adaf740a9eabbaee935a"
+    },
+    {
+      "name": "raid_coordinator.py",
+      "sha256": "b83f400bed345decc53fe0d118e6c9cc49da48f85f474c24b020a56425dca480"
+    },
+    {
+      "name": "raid_loss_policy.py",
+      "sha256": "18af368a4b658ebedf6e4b6f88f0999037aeb202645ade812c5e2adc08461363"
+    },
+    {
+      "name": "raid_recap_recovery.py",
+      "sha256": "2dedde0faa90d9188be2dd7394c0d9e1daa1413137a97c0f7b8510deffda64ee"
+    },
+    {
+      "name": "raid_result_native_text.py",
+      "sha256": "bdd6004b4234660a102eb936c0bb7d31f3cb05ab3b7f33a546a55a4a16d18572"
+    },
+    {
+      "name": "raid_result_report.py",
+      "sha256": "cf6afd0aa574d4a1d7bb07c07426b17ac80e60749f57dcc0ce275f1213524d91"
+    },
+    {
+      "name": "raid_session.py",
+      "sha256": "f9b43a63702e1585109703416b09de9b2f5e2278735f3038b01f61655a26804b"
+    },
+    {
+      "name": "read_local_state.py",
+      "sha256": "41e9ccdbbf6401a4b76c99319e042c8e3f9b5ed6e0d22bfd86f6c52565e84bda"
+    },
+    {
+      "name": "restore_armor.py",
+      "sha256": "8f860f09cf2e52e4b480276b75d534d041259b7011c89531f420c377cb36a55d"
+    },
+    {
+      "name": "restore_lookup_cache.py",
+      "sha256": "8edfcc765a71bfa7a007eb8f1ed3970cf33b2ba893d15b7a9d6fd975ac108d9c"
+    },
+    {
+      "name": "restore_profile.py",
+      "sha256": "cbbbaab7ccf3ee59a31146f940ce445f202c4362d0aa0cad49f4380e68c17aeb"
+    },
+    {
+      "name": "restore_quest_readback.py",
+      "sha256": "5cd2ef64ea47a03c33f25b339da622caa003caa26241ad5b9d0f4a2b4ae232c3"
+    },
+    {
+      "name": "roster_progress.py",
+      "sha256": "55573840d4a805212ea823134ea364431c5e0b3a31edb1c4a5a89b6c5898f033"
+    },
+    {
+      "name": "runtime_dependencies.py",
+      "sha256": "f13598e99f237fff0e215e43e0e19cbe70fd94aeb006017acf6822c6c6d39ef0"
+    },
+    {
+      "name": "runtime_guard.py",
+      "sha256": "0d4a1445a8e9aa30710f4e57525b2aa9748d79855dc9104b73acd1942b68b1c2"
+    },
+    {
+      "name": "runtime_language.py",
+      "sha256": "cdceb5c89900116658df8ff3352b1500bf187a8586fe2fc8d5af4bf5b87f96fe"
+    },
+    {
+      "name": "runtime_layout.py",
+      "sha256": "4834729a191920a62f0dd4919ab73bb2baf7d32fdafdd423aaae5765990f07aa"
+    },
+    {
+      "name": "runtime_objects.py",
+      "sha256": "c2dd3bec20501e57ee4d0b85cfefc88d11f947cb0ee8cd4069dc03739e7f733f"
+    },
+    {
+      "name": "vendor_coordinator.py",
+      "sha256": "9f59141feb8eb5003c3bd5dc6bbc0a9f985d7c7f2f25158e259fd81f65d26203"
+    },
+    {
+      "name": "vendor_rotation.py",
+      "sha256": "2283ecbfc0675768b8550781bd4ccfc15926663edecb6bf1b1cde8ad718f1ec4"
+    }
+  ],
+  "packages": [
+    {
+      "name": "Hunger-Offline_OBT_Test_02_P.pak",
+      "sha256": "280f1949966a095dd1e9f7f3f149a2f06a9ff259bc994ca89f4f3fd329c2a357"
+    },
+    {
+      "name": "Hunger-Offline_OBT_Test_02_P.ucas",
+      "sha256": "88b24aaf477babaf516f87e92c2622c49f41a5dfc18f1dd920fdb99db128b173"
+    },
+    {
+      "name": "Hunger-Offline_OBT_Test_02_P.utoc",
+      "sha256": "eb31304fed4951881b92a7cc143be2413055fa75055637ced8e639c1c75cf0db"
+    }
+  ],
+  "allowedPackageNames": [
+    "Hunger-Offline_OBT_Test_02_P.pak",
+    "Hunger-Offline_OBT_Test_02_P.ucas",
+    "Hunger-Offline_OBT_Test_02_P.utoc",
+    "Hunger-Russian_OBT_26_P.pak",
+    "Hunger-Russian_OBT_26_P.ucas",
+    "Hunger-Russian_OBT_26_P.utoc",
+    "Hunger-Windows.pak",
+    "Hunger-Windows.ucas",
+    "Hunger-Windows.utoc",
+    "Hunger-Windows_s1.ucas",
+    "Hunger-Windows_s2.ucas",
+    "Hunger-Windows_s3.ucas",
+    "Hunger-Windows_s4.ucas",
+    "Hunger-Windows_s5.ucas",
+    "Hunger-Windows_s6.ucas",
+    "Hunger-Windows_s7.ucas",
+    "Hunger-Windows_s8.ucas",
+    "Hunger-Windows_s9.ucas",
+    "global.ucas",
+    "global.utoc"
+  ],
+  "status": "CandidateAwaitingGameplay",
+  "validation": {
+    "semanticTests": 153,
+    "nativeByteGuards": 23,
+    "startupCodeBoundaries": 62,
+    "oldQuestCount": 48,
+    "oldObjectiveCount": 114,
+    "liveNativeCallsExecuted": false,
+    "rosterEntrySiteVerified": true
+  },
+  "scope": "Solo OBT cycle only; multiplayer not enabled; independent copied saves",
+  "debuggerDependency": "Tools/Debuggers/x64/cdb.exe",
+  "revision": 10,
+  "variant": "isolated-nosteam-experiment",
+  "basedOnRevision": 10,
+  "noSteamRevision": 10,
+  "performanceNotes": {
+    "storage": "native scoped fetch gate; user confirmed smooth transfers in PID 22476",
+    "quests": "one native batch plus verified widget cache; runtime test pending",
+    "restore": "Paused-only object-name cache; checks retained; next-launch timing validation pending."
+  },
+  "userSettingsPolicy": "Preserve existing UserDir and INI; no forced resolution/window mode or automatic graphics benchmark.",
+  "steamClientPolicy": "May remain running; game uses -nosteam/Null; unexpected SteamAPI_Init stops before executing.",
+  "snapshotRetryNotes": "Retry transient array-header race only in running read-only cosmetic preflight; maximum four retries, fifth failure fatal; paused transactions unchanged.",
+  "optionalPackages": [
+    {
+      "name": "Hunger-Russian_OBT_26_P.pak",
+      "sha256": "4561fbe2bfc1942a00079f4eadf4bb5f71992761651d8c2bbfc24fa8899913e1"
+    },
+    {
+      "name": "Hunger-Russian_OBT_26_P.ucas",
+      "sha256": "59fa3a8ad1e231124d71fbba89d4982addf16ba5d270d50603501ee1c7918fc8"
+    },
+    {
+      "name": "Hunger-Russian_OBT_26_P.utoc",
+      "sha256": "80532d2dbbcc08e242b11637276a91165db5fe5f23ebb6f1a50ed4f6af596031"
+    }
+  ],
+  "distributionNotes": "Required offline components only. Saves, settings, logs and translation excluded."
+}
