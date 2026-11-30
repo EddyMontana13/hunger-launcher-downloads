@@ -1,0 +1,3 @@
+bu35 Hunger_Win64_Shipping+0x569f72e ".if (@$t8 == 6) { .if (poi(0x10000070008) == 4) { eq 0x100000700a0 poi(0x100000700a0)+1; r @rip=Hunger_Win64_Shipping+0x569f734; }; }; g;"
+bu160 Hunger_Win64_Shipping+0x569954b ".if (@$t8 != 6) { g; } .elsif (poi(0x10000070008) != 4) { g; } .else { eq 0x10000070268 poi(0x10000070268)+1; eq 0x10000070270 @rdi; r @rip=Hunger_Win64_Shipping+0x569954d; g; }"
+bu161 Hunger_Win64_Shipping+0x56b2d16 ".if (@$t8 == 6) { .if (poi(0x10000070008) == 4) { .if (dwo(@rbx-8) < 0x3f800000) { r @rip=Hunger_Win64_Shipping+0x56b2d42; }; }; }; g;"
