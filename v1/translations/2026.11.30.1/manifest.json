@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "version": "2026.11.30.1",
+  "gameBuild": "30365fc571b985535e448f73c3daa5d15b31c486d9cd43b870820a3b15d3cd87",
+  "files": [
+    {
+      "name": "Hunger-Russian_OBT_26_P.pak",
+      "size": 6820336,
+      "sha256": "4561fbe2bfc1942a00079f4eadf4bb5f71992761651d8c2bbfc24fa8899913e1",
+      "parts": [
+        {
+          "size": 6820336,
+          "sha256": "4561fbe2bfc1942a00079f4eadf4bb5f71992761651d8c2bbfc24fa8899913e1"
+        }
+      ]
+    },
+    {
+      "name": "Hunger-Russian_OBT_26_P.ucas",
+      "size": 149142629,
+      "sha256": "59fa3a8ad1e231124d71fbba89d4982addf16ba5d270d50603501ee1c7918fc8",
+      "parts": [
+        {
+          "size": 8388608,
+          "sha256": "c0f0cb49af72bf8ff5c0f1786f13d94c36da7abc87a9e1b19e6a350ebaad9f2c"
+        },
+        {
+          "size": 8388608,
+          "sha256": "1c26f2a1cf54be7e966542f11bbe2e0d03e432fbf7b82c36e976a70febaf9466"
+        },
+        {
+          "size": 8388608,
+          "sha256": "0dac9f84778ad1bf2ba4e4414b97ba257b97770ef517ba363fd9961f97fb34a3"
+        },
+        {
+          "size": 8388608,
+          "sha256": "511dbce68ba86065938c3f4a93245919e47fe41a328dfb50a69711c411037f05"
+        },
+        {
+          "size": 8388608,
+          "sha256": "6cab225520b8dc74f88b0b602bc8a7b58e4c064c0a375b9b0cbdc441b9b7e9ef"
+        },
+        {
+          "size": 8388608,
+          "sha256": "bc5481f7f1cbda7a509b0355db40937223a3d9f5455c5feb460b120c2dde45f6"
+        },
+        {
+          "size": 8388608,
+          "sha256": "0ef6b7e99a9330bc86ea266cb0afd71c431d6a11b5e7147f43c53c96b4cf63a4"
+        },
+        {
+          "size": 8388608,
+          "sha256": "34d74864196d04f39bb59686794c89aa51567c72cc0a1c4c1c5fc7d233ce06aa"
+        },
+        {
+          "size": 8388608,
+          "sha256": "eac9d322d5c4e1528202fe55e9df7df6699bedd7131a18c8f7e540ef6aa8e35c"
+        },
+        {
+          "size": 8388608,
+          "sha256": "bbae14db5acd457b60ee03bd0c2279e154f426db418d3faae66957d676783a0c"
+        },
+        {
+          "size": 8388608,
+          "sha256": "5a5ff9f70c62ae80248f222c429f751ee8ff83d7b92409988822fc22174101ba"
+        },
+        {
+          "size": 8388608,
+          "sha256": "87796b02e10204eedfa7d7825e8731adc623fd211c453cf57744fd00babe0336"
+        },
+        {
+          "size": 8388608,
+          "sha256": "691ed60cd9bd4b8dd3d97fae2d162e4bbe4b47fd662ba9fb726ec82822c32b0e"
+        },
+        {
+          "size": 8388608,
+          "sha256": "ec03eed5e8377da008a4992de54d64c06ebc6cd2954b3e9907bc5b548520ada6"
+        },
+        {
+          "size": 8388608,
+          "sha256": "20fb7de858091f2ae8f538e02148759eb6cd105ec7de6d2aa07164d5e055de6b"
+        },
+        {
+          "size": 8388608,
+          "sha256": "abe9f2407f2a60be92c41f1b149c2a2da32eb8881e8d05a081685f976cd3cd97"
+        },
+        {
+          "size": 8388608,
+          "sha256": "3e056ab4ddd79e40447a9292cc3f6f6026dc0369109672b9655835fd65267a74"
+        },
+        {
+          "size": 6536293,
+          "sha256": "fc6b356eff47a58fd10f82a076819f4f5f63a4a381030d3a9abe7d0631ec8d57"
+        }
+      ]
+    },
+    {
+      "name": "Hunger-Russian_OBT_26_P.utoc",
+      "size": 94468,
+      "sha256": "80532d2dbbcc08e242b11637276a91165db5fe5f23ebb6f1a50ed4f6af596031",
+      "parts": [
+        {
+          "size": 94468,
+          "sha256": "80532d2dbbcc08e242b11637276a91165db5fe5f23ebb6f1a50ed4f6af596031"
+        }
+      ]
+    }
+  ]
+}
