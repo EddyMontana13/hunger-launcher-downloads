@@ -1,0 +1,72 @@
+[
+  {
+    "name": "global.ucas",
+    "size": 3237248,
+    "sha256": "f056c6724789d811ed7a76e761d0464235cb7045edd6e22ad313ddbf990f7274"
+  },
+  {
+    "name": "global.utoc",
+    "size": 794,
+    "sha256": "f512ba81d368ed129ae0a44854ada5981b27c50dd80274a340350997567a9141"
+  },
+  {
+    "name": "Hunger-Windows_s1.ucas",
+    "size": 2147072208,
+    "sha256": "1be7c66df5ca3a881c92e3f51235e5e621a40d9f8c965c1db599a93321d58d7a"
+  },
+  {
+    "name": "Hunger-Windows_s2.ucas",
+    "size": 2146821520,
+    "sha256": "ece71adf92ed665ef90af45101cba26478241c92d1ee56a8c66f772434e56c1d"
+  },
+  {
+    "name": "Hunger-Windows_s3.ucas",
+    "size": 2147375184,
+    "sha256": "b56aa80d0fe9ba942e63a0f0001fe9573236199fe9ef4381acc78e31c3392503"
+  },
+  {
+    "name": "Hunger-Windows_s4.ucas",
+    "size": 2145892048,
+    "sha256": "112561e7ec5a7e32e5c111547e3d379918678796921390710c2d25bffd2de53f"
+  },
+  {
+    "name": "Hunger-Windows_s5.ucas",
+    "size": 2146362672,
+    "sha256": "7fd2d5dba95c24f1f0199d8fef0da4ebadc9236c1b385263f50780af07a5e19f"
+  },
+  {
+    "name": "Hunger-Windows_s6.ucas",
+    "size": 2143429120,
+    "sha256": "f3c07928516af017dae0d95fe2518e8159ce9d12e6ece432b4c45967b586d1e6"
+  },
+  {
+    "name": "Hunger-Windows_s7.ucas",
+    "size": 2143090944,
+    "sha256": "bd3c539637988704222198f9cd06ba751c3dff30bb611728540bd1bddc157af3"
+  },
+  {
+    "name": "Hunger-Windows_s8.ucas",
+    "size": 2147162016,
+    "sha256": "e47b9ddbc5a118c9fb2f7689b59198ce43e707c685b69a311a1e495da3ed242f"
+  },
+  {
+    "name": "Hunger-Windows_s9.ucas",
+    "size": 476132832,
+    "sha256": "a708aab5a4f664b132b0314804b6f2d796c0e706045a4ae9f3986a5c823d0080"
+  },
+  {
+    "name": "Hunger-Windows.pak",
+    "size": 117233640,
+    "sha256": "b2767e3e2491b64dc033aa3c38eaa18345bb6e764cbbccae24145013d7d50c1e"
+  },
+  {
+    "name": "Hunger-Windows.ucas",
+    "size": 2146282624,
+    "sha256": "177368e4f43ca8e5b50b4655422d2034b69be8dd47b5c53f88b585f867d56150"
+  },
+  {
+    "name": "Hunger-Windows.utoc",
+    "size": 14213082,
+    "sha256": "3c5d70a00949d7c02d7e79d1a63115952bda3ab94c45df78a2355584635a1e9c"
+  }
+]

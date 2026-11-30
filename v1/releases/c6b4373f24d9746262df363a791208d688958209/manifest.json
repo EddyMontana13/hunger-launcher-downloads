@@ -1,0 +1,881 @@
+{
+  "schema": 2,
+  "version": "2026.11.30.8",
+  "gameBuild": "30365fc571b985535e448f73c3daa5d15b31c486d9cd43b870820a3b15d3cd87",
+  "notes": "Восстановленный офлайн-запуск, исправления хранилища и повтор чтения после эвакуации. Сохранения и настройки не изменяются.",
+  "files": [
+    {
+      "path": "Hunger/Content/Paks/Hunger-Offline_OBT_Test_02_P.pak",
+      "size": 564,
+      "sha256": "280f1949966a095dd1e9f7f3f149a2f06a9ff259bc994ca89f4f3fd329c2a357",
+      "assetId": 809375426
+    },
+    {
+      "path": "Hunger/Content/Paks/Hunger-Offline_OBT_Test_02_P.ucas",
+      "size": 11386,
+      "sha256": "88b24aaf477babaf516f87e92c2622c49f41a5dfc18f1dd920fdb99db128b173",
+      "assetId": 809375526
+    },
+    {
+      "path": "Hunger/Content/Paks/Hunger-Offline_OBT_Test_02_P.utoc",
+      "size": 460,
+      "sha256": "eb31304fed4951881b92a7cc143be2413055fa75055637ced8e639c1c75cf0db",
+      "assetId": 809375586
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/Start-OBTCycle.ps1",
+      "size": 6972,
+      "sha256": "360fb458e1708c745deb6f0823610c1e15fe644dc32af5f80c8df475d0536f5d"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/bootstrap/npc-local-dispatch.txt",
+      "size": 1105,
+      "sha256": "64529ee04c340162cb309376f15d92e3d0aec5d9063d3dc459c244b15f16bbd4"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/bootstrap/quest-dialogue-local.txt",
+      "size": 2133,
+      "sha256": "fc9fcf1a98eb4c4328939e9a6ee0a0137f81be637b22cacbcb6c4633ca005995"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/bootstrap/roster-city-live.txt",
+      "size": 795,
+      "sha256": "31aed00f03438df28199fbb16bdf68832ba09c6b585f060e8477ef986f17021f"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/bootstrap/roster-probe.txt",
+      "size": 2492,
+      "sha256": "56cb61859cadc391fccd5061a27a7aea8b26e9d924b52d4b05c1373523839aff"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/character_store.py",
+      "size": 3071,
+      "sha256": "51b64ee3c2f33b750931477c6ee8114f5222366af3013e39c2a7a5f088750d8f"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/compose_obt.py",
+      "size": 3760,
+      "sha256": "0e4ba2c775872f9af623406eaaf4f37158368c1fa2cc8e26b6bc56ac0a3bdced"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/cosmetic_progress_coordinator.py",
+      "size": 8446,
+      "sha256": "475e7e4b0c07d363fc66dfd679363bedf8eea3e5c855b929380fa56ca0a0542f"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/creator_catalog.txt",
+      "size": 421347,
+      "sha256": "d130adc4a6f79d646a7247b0c9e17356fa778a8426ac78f91766d840024fe809"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/creator_native.py",
+      "size": 5578,
+      "sha256": "fc4133a28f37ad55ff6466a818d4348f1842839d14d88b0fdddc1fe3f64e3a48"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/creator_protocol.py",
+      "size": 3481,
+      "sha256": "2b3758c4df4e2e0e9ee390f949df239e5b11368d1a3a7cd425b1402f2bf0bab1"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/creator_restore.py",
+      "size": 5201,
+      "sha256": "de4e5ba919c441eeb0d639c0f78d467ae467aca04cebc824d499b0d21227ad2d"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/creator_service.py",
+      "size": 9223,
+      "sha256": "cbbc86064eb739619e112e3bc48f7f1ade70d0cbd6cb2576c3936f1c76125976"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/debugger_input.py",
+      "size": 2538,
+      "sha256": "cf37d5dd78c8df71022cb5da79d81170b92b4480d8820f93ee010c809be31295"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/experience_coordinator.py",
+      "size": 10589,
+      "sha256": "a8fc006570f1e23a5253cf093d8c480c007c84ea52c310db003715ce3b386385"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/gallery_access.py",
+      "size": 3046,
+      "sha256": "35ba83c0598ddb1d8099dde6ea9cdf9bd16c2d81ee3cf035025fe24f5d00aad7"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/hardware_graphics.py",
+      "size": 5228,
+      "sha256": "759cc824141459de5cad3ae3b9367e27b4270b5bca6b0eb8b308585c217e22cb"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/initial_character.py",
+      "size": 838,
+      "sha256": "b08949f8cd9fce878e02efadcc2aea943b0caf971f2938e663efe21a9a97868e"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/inventory_file.py",
+      "size": 4252,
+      "sha256": "a04b7b64d51f2820f67c02d46f289d6b08a035a6dc33a078c647558dfc6fb851"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/launch_debugger.py",
+      "size": 1054,
+      "sha256": "d76b8bc18fbde52fd7cc90370b29398e9937ce11d2411ba909a6532ca1b34e8c"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/launcher-update-check.txt",
+      "size": 263,
+      "sha256": "6c1955edc4567e9ee22a450b2f99d93719a09f4943533386f56b6e43d5585dce"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/live_native_queue.py",
+      "size": 2475,
+      "sha256": "ba8a69148ec49fb7a9f7014f87382f4fc0bb0009481997e383868ea125451362"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-characters-startup.txt",
+      "size": 2227,
+      "sha256": "39a3b65b4288f572fc64e902982decd25bd4f931c3d95ffb7352a2dc2c057ac9"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-experience-startup.txt",
+      "size": 304,
+      "sha256": "6e14f1e49a1c82ad270870b529b0c0c4cdb5e5868c44d7245b4e6a15e70403ab"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-interactions-startup.txt",
+      "size": 573,
+      "sha256": "814089ea6b335663b9f1d4b97d2a2313533657b7aa9e71f79a9573a953e61f86"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-quest-dialogue-generalized.txt",
+      "size": 2609,
+      "sha256": "ffa1350e6f91400453aa8562013ce988dce92e58269ee96c397e70982f17f7b2"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-quest-rewards-startup.txt",
+      "size": 474,
+      "sha256": "e9c443f265b8023846668969c49ac1bebd1d1bf22077b4f1746e7d3452557b2b"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-raid-outcomes-startup.txt",
+      "size": 1035,
+      "sha256": "4c066513809d33a259f80400a7513094bd9a32c8ae90d8d3cbc8383a701ef3b7"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-raid-startup.txt",
+      "size": 250,
+      "sha256": "6969b365474a5786dc97243e5eefd594520666f14a2fbc7e3d64f392fdf28d14"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local-vendor-startup.txt",
+      "size": 2767,
+      "sha256": "1b83f6346c32152176b597b188b8a7002315ed45f9772239e36df1d395b82ce1"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_abilities.py",
+      "size": 15102,
+      "sha256": "1540d7434c6804ed6b0367ccfad279428a63c88fe0191174ad3c2b378823a148"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_appearance.py",
+      "size": 9035,
+      "sha256": "1e1701318490191fb4a808027fdfe07a6645bdc0abc1ca0fe351abba8bd9130b"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_balance.py",
+      "size": 11330,
+      "sha256": "fb8603789d8d147e874b5a86f0cbeb4d5337ff74295be472c563708394a4cba2"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_characters.py",
+      "size": 6769,
+      "sha256": "22f58fa24024760798cb7399723bc00d7937b98f92cb0696a553aed28200be5e"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_cosmetic_craft.py",
+      "size": 6016,
+      "sha256": "516166578306fdce32330e686e5302e43fb7013a3982c5869cbfb44450ae9311"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_cosmetic_equip.py",
+      "size": 3183,
+      "sha256": "e861053e57f01c6bae245df11fa8000ec92f7c4aa9481f909ec38b081ee61da5"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_cosmetic_menu.py",
+      "size": 5551,
+      "sha256": "66a48ae30a973205a04a84f307f04e6f7e44691e334b086c8904d9218b5c09fa"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_cosmetic_progress.py",
+      "size": 7997,
+      "sha256": "c7ba2f1aa3abfe2b9ff4bc07a79b8e1165541e879026cb0f986b1630daadb7dc"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_experience.py",
+      "size": 3823,
+      "sha256": "cd1e9ad2e4ec9e6b6289032997fa64bb625ad0813e73ad137bedcbcb993e59ef"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_interactions.py",
+      "size": 3804,
+      "sha256": "49f446216ccd1298bcf70f8ed37be3e40b9dc76665e29d99525d9dabd9dc9704"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_loot.py",
+      "size": 4266,
+      "sha256": "6257f0cf387d9f11f0f38897d3729faf850d9a37707c127e23b21fde749e4596"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_mastery.py",
+      "size": 10969,
+      "sha256": "5442e7f98bbe7beec6e1a6a2e5227a8f8668ea2b2cf5d6f7975b28315de71556"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_nickname.py",
+      "size": 1646,
+      "sha256": "9b3026de97bd2244f43105944959be63b80d71bcafa8630de0f8603d5f179ef3"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_party.py",
+      "size": 2542,
+      "sha256": "82b2b7ec47532776e379f1831f93e1a38937cda204e4ff49d880a52d870e1d58"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_prestige.py",
+      "size": 10213,
+      "sha256": "2251f014534d1e2f3c1e11290e441fb00f9e9314545b89c7cc77990455da7917"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_professions.py",
+      "size": 793,
+      "sha256": "3060b36f38c069e029ee3500bbbefc5227693d5a3acb26e4e55a80c12e539ad4"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_profile.py",
+      "size": 8436,
+      "sha256": "695960a2e8dd13ecf86408b5ad41a09ca5ffa5a54114aac645f99681e5ddb479"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_quest_dialogue.py",
+      "size": 3252,
+      "sha256": "43d6e44955701ef46bbe41c00d5c698e32ec7b53c66a847a77d8be3e9fc88249"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_quest_reputation.py",
+      "size": 3008,
+      "sha256": "8e75e1be3f543d7a3f0a0a7dc2b7d2553ea1d49abb6e6f37cd229618c3368df9"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_quest_rewards.py",
+      "size": 9946,
+      "sha256": "0cc71a110cbbd7a1cd29439923b3ee50dec54bcdc22726709c89feb24be85dd5"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_quests.py",
+      "size": 947,
+      "sha256": "e9d92d3eee3650291d199d2c1669c5a1a9bd12e575a813ed1718d290f2e37a21"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_raid_outcomes.py",
+      "size": 5266,
+      "sha256": "5ca5f4359f4b0f4d3cf94d12734416f2bbf7a6e3cd469eff5bb683955b4c66d3"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_raid_queue.py",
+      "size": 3987,
+      "sha256": "58fe62bc91c68c7dfa9d86e08a5aad28bec61a2e0fbdf0253d290b27b32e31d8"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_raid_results.py",
+      "size": 8020,
+      "sha256": "686823c3a0153580e5a3d8c82aeb828bd2288f7079eada5f5a0b3e4c9f66564e"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_raid_return.py",
+      "size": 3477,
+      "sha256": "2705c1a9920b43c5aab3389f83f481ab6f4aae57d10336f44ddbad841f3bc169"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_reputation.py",
+      "size": 2075,
+      "sha256": "e697e1b7753ec439f6677b8d25887791d3a166d932f57ff7e20bdb4f6da78780"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_roster_entry.py",
+      "size": 1120,
+      "sha256": "b1aa0c89b010f5e7151ebee59db9d6dee3e161d7d1780b97ed5e1925524e0331"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_rotation.py",
+      "size": 2183,
+      "sha256": "306a72e18e1d3a1da280fd2e33634ed6acd450012182d2b4c625c25df8ace379"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_travel.py",
+      "size": 5853,
+      "sha256": "da99d3c83016adc94e4b6e66542d55a0150977a7defc7da8dae8b4d029f3bb38"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/local_vendor.py",
+      "size": 15983,
+      "sha256": "88229711b36ac263f3f563915697a9dcf5aaef949b536540fbe3a6c2c969386f"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/main-menu-flow.txt",
+      "size": 1602,
+      "sha256": "862b05571e6d583d3988a6e1441a9ff491d206ac7367325f1951ae80c51b21e1"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/mastery_reset.py",
+      "size": 4871,
+      "sha256": "e25198478651a86cde2f90338d344e9b73cfaaa7d0ec53b8142ccaa59ba9a4e8"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/mastery_reset_abi.py",
+      "size": 1274,
+      "sha256": "df28ff9271e07a8674ae707ea100e635aab1b00642b5a3c339c1fd6717a52db5"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/mastery_reset_coordinator.py",
+      "size": 12047,
+      "sha256": "374e847040233508d9c03c45859c2a1ed3604c1819db9ca9327eeb127fdc630d"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/mastery_reset_runtime.txt",
+      "size": 2773,
+      "sha256": "09812facfee02883d72226d86bf7a9aef79fbcf2bf0be23f9f27d0a5fbbf0547"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/native_debugger_interrupt.py",
+      "size": 1071,
+      "sha256": "17d7cb62e0088df8da01b6d56e52f315c9b1772901d44fbe62045a310f44a8d9"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/native_fetch_gate.py",
+      "size": 5898,
+      "sha256": "0344a9fec0034f4a9ada5b19295ea05d7cb4c1b6b593bf2b6fb1056d0d5f44af"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/native_queue.py",
+      "size": 3307,
+      "sha256": "3cd48021e6c365fb13a701b0e1f07c202570eac80c45baadce1afce92f8d5118"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/native_recap_scroll.py",
+      "size": 5290,
+      "sha256": "4cc5caed3935cf357a0574229cbd12dafaff93c7ec661fc7a3ee73bd0497b0f8"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/native_script_assets.py",
+      "size": 648,
+      "sha256": "eb9f3d546625464fd2d70dc67db6b53aa66894a5af6de1a8ed475dc30256cb74"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/network_abilities.py",
+      "size": 4349,
+      "sha256": "397e5093322fab68bef45d96e2d1698d9fb6d144603cb8b2686dd657942f3216"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/network_experience_observer.py",
+      "size": 7247,
+      "sha256": "4e3d4b15187de05ab70d8581585a132843bf843fec16773785da9d1d91e1990c"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/network_profile_native.py",
+      "size": 11152,
+      "sha256": "c9bfaf1652c5b078ad6095e496fe890327032d6bff7440c13e8682e478ca7b58"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/network_progress_queue.py",
+      "size": 11875,
+      "sha256": "c052e06b1b8d22621ac9dace22bd99ffdf252221f87aa08d203723d90f3e6222"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/obt-manifest.json",
+      "size": 17881,
+      "sha256": "cd7694ee12618c8766d03d647860ba832d7f2b8f42037557a2e44ac458e41bac"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/obt_build.py",
+      "size": 479,
+      "sha256": "adf8e4a3727ee5a31dca1c5f00a1f4fdcd15e67081f0402a7b3d2a3e3c8dd4e5"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/original_content.py",
+      "size": 2211,
+      "sha256": "e06282da604befec49b02f846167f9684cd0556185d6d60fbd592bc202a2d147"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/original_packages.txt",
+      "size": 2157,
+      "sha256": "790e3ebd3103d9f805ebdeab5066fab83aef6d980379f453021b6777471ef99c"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/portable_paths.py",
+      "size": 204,
+      "sha256": "d712feeb712e14310aed77a77c0ed1f2345aa4b474902e39dbe2a6daa03f494a"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/prestige_account_roster.py",
+      "size": 3513,
+      "sha256": "7d53b893d13644a3865931ae9adcbb7165f2309e3edcfd4cd554c47d1cde7d34"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/prestige_coordinator.py",
+      "size": 22543,
+      "sha256": "1f3b91b2f8d9bb6f87e2701d13b6d6a72627bfa03c893636417d59d354e434ff"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/prestige_entry.py",
+      "size": 679,
+      "sha256": "f0153948ec663020ba7a5faf13f775340d4bfbc5d4ae53e6701521c8a8d70876"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/prestige_limit.py",
+      "size": 2300,
+      "sha256": "3f80907467d3485d28c7059fb8382dc3644deda56f04c72fd3cf56bf20d7db7e"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/prestige_runtime.txt",
+      "size": 4403,
+      "sha256": "9740c21eb9a5e933f63643070f7e1e37f58d7eacc8c0b808d7e5e4f2a59dda1c"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/profile-startup.txt",
+      "size": 1486,
+      "sha256": "3ece3a0c5551a47b19ebe9d39e672f056fe6b80ecaa35fc8abd02805b7a77b91"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/profile_payload.py",
+      "size": 8025,
+      "sha256": "ae77602464a1559a1d4854d66ebf3095c2ccf788ec73c1ff680cc97e29779520"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/profile_reflection.py",
+      "size": 4177,
+      "sha256": "a86705db3bf97252b6a01b79c93a6b557eca0360c8e40d7d874f99a9d45c8962"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/profile_startup.py",
+      "size": 622,
+      "sha256": "f2d816f28a3f76b473f449fca85ee2f9b65ce7da09968310843b71cef4b8bc99"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/profile_worker.py",
+      "size": 27587,
+      "sha256": "8f5811248eb57de7d95d91393a8100f250813ed7747393eb4c8d2def4c201ca5"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_asyncio.pyd",
+      "size": 75056,
+      "sha256": "6e25a06a8dd905c69a65f229a94e892232a9363438183a4f934cf6fbddf53e19",
+      "assetId": 809375657
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_bz2.pyd",
+      "size": 88880,
+      "sha256": "df5e5c6023daddba166b3d57265c89764817b3f60ec49d5b9421c4b93f42bccb",
+      "assetId": 809375735
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_ctypes.pyd",
+      "size": 131888,
+      "sha256": "61546cbf4d68afdcdc6adb7c092d08776c738062b8696dd8e12b14092cc68c24",
+      "assetId": 809375804
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_decimal.pyd",
+      "size": 263984,
+      "sha256": "285ed3ce2f35a250f7501cb3d45e38c157f99545dba277019f523d163329faa1",
+      "assetId": 809375900
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_elementtree.pyd",
+      "size": 137520,
+      "sha256": "ba28eeeedc1825e0514a0b5848127b4928f1815443653b12c93e7a47207ec3a1",
+      "assetId": 809375995
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_hashlib.pyd",
+      "size": 70448,
+      "sha256": "7947984cd95ac581dea8de194ecc3c8e7de05065b6fcca44746dd1d259ad126c",
+      "assetId": 809376086
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_lzma.pyd",
+      "size": 168240,
+      "sha256": "a168fc517c3c150fc4fb95ce75aa3366fb58170d5c29556b1c04bcf890d4b3a1",
+      "assetId": 809376182
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_msi.pyd",
+      "size": 48944,
+      "sha256": "1b666258e36552005cfb8e4f214aaf1cc824033373b07995679ff17b68c0948e",
+      "assetId": 809376275
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_multiprocessing.pyd",
+      "size": 39728,
+      "sha256": "0520362d7dbaa95539515a8d3a0022f737be8204c186a907bdf5a51db0d0793e",
+      "assetId": 809376328
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_overlapped.pyd",
+      "size": 59696,
+      "sha256": "96e24221154e505906ec83bbd06729cb7699a77bd59f5621963d35c777e3553f",
+      "assetId": 809376419
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_queue.pyd",
+      "size": 36144,
+      "sha256": "6e38c7901f6a86d6e71dd3b92ceab917f998fdf10b26f5934c239e29811b5563",
+      "assetId": 809376495
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_socket.pyd",
+      "size": 87344,
+      "sha256": "a985132c4618d509edf5c571c100e82786d30ff02cc0701e591a67025565b6d3",
+      "assetId": 809376592
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_sqlite3.pyd",
+      "size": 127792,
+      "sha256": "721b87599486f1c2b05b54873e629770b145e8e46e158533a87c107d983239d9",
+      "assetId": 809376647
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_ssl.pyd",
+      "size": 180528,
+      "sha256": "f4cd52c6bf6e9538a08ba816234b3f5839aa19a419752795c4a3236e69e2f8fc",
+      "assetId": 809376702
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_uuid.pyd",
+      "size": 29488,
+      "sha256": "5db074f32ef0dea31f129097e568a3301bebb181027742606b7a985d5e65ab73",
+      "assetId": 809376804
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_wmi.pyd",
+      "size": 41264,
+      "sha256": "63f9c9db12e27dfc1d00dce37248d4ef13cfa3a37cb2f90faca06d45415bcdc4",
+      "assetId": 809376891
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/_zoneinfo.pyd",
+      "size": 52016,
+      "sha256": "25806d91e185658eb1104c2d5da3e0898bff8cb094ed6a9438e70e0b82f16b75",
+      "assetId": 809376977
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/libcrypto-3-x64.dll",
+      "size": 8003376,
+      "sha256": "c1823e279b5cfd40c5c46e082d14b5d20d2884102079254b2b016f59266d76c7",
+      "assetId": 809377075
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/libffi-8.dll",
+      "size": 43824,
+      "sha256": "c5ae4dad3cfd76b1ca59b87505079382072f8eb1cde719fcd7c729fceebf898b",
+      "assetId": 809377378
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/libssl-3-x64.dll",
+      "size": 1599280,
+      "sha256": "167a7e7db94acabe59de0022f206674569e77873fa1572513dcff08abd26c379",
+      "assetId": 809377464
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/pyexpat.pyd",
+      "size": 226096,
+      "sha256": "728f6f2ed737f624b38d354e2c75aca9851d7fe4d50053449c8e1cfb16c85ca6",
+      "assetId": 809377632
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/select.pyd",
+      "size": 34608,
+      "sha256": "161357b19a682cb7a40c103a7dcc1e4a1a604ca10d9c069da4a451540b6f2638",
+      "assetId": 809377737
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/sqlite3.dll",
+      "size": 1623344,
+      "sha256": "0741567982c2f68e73723b80e74906f06dcf9834f4341fbd77ced78628893513",
+      "assetId": 809377848
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/unicodedata.pyd",
+      "size": 1143600,
+      "sha256": "f27c02636e6006f6dd074ea2e054e133efaed32b101a973c9bb9dd999bee3207",
+      "assetId": 809378009
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/DLLs/winsound.pyd",
+      "size": 34096,
+      "sha256": "e6cb9e8ee3c66718647ee44dd27f5acd1a1cc870153eb7c836a80d7a62cc81c7",
+      "assetId": 809378130
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/LICENSE.txt",
+      "size": 25066,
+      "sha256": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/python.exe",
+      "size": 107312,
+      "sha256": "f8b45d63047da9d9adf09892e4cc4317b859e86a93a478cc9616bc69d3b176e5",
+      "assetId": 809378224
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/python3.dll",
+      "size": 71984,
+      "sha256": "418cbd58ec56b6ac75b3000b30428ca33339425685b980fe444f0bfdcae7d94e",
+      "assetId": 809378310
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/python312._pth",
+      "size": 28,
+      "sha256": "023dc5c098ea903bded3f2d0b126aa9513862b47d5c3977132555c5b2476fb71"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/python312.dll",
+      "size": 6985520,
+      "sha256": "0ca3acbf9ce7165a4e3779fa9ddececa652af781b22c2bd2ba377d0d6b4c9c01",
+      "assetId": 809378400
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/python312.zip",
+      "size": 2714894,
+      "sha256": "615587c0fda38a7ae613e2b28273ffbdc8b3d726f7be6888108f53554f8225d0",
+      "assetId": 809378826
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/pythonw.exe",
+      "size": 105776,
+      "sha256": "9af6689f39d75ccb58d1dc17371d4071facd7a6bcf177c47b591359c78b84b36",
+      "assetId": 809379034
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/vcruntime140.dll",
+      "size": 124544,
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+      "assetId": 809379156
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/python/vcruntime140_1.dll",
+      "size": 49792,
+      "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f",
+      "assetId": 809379274
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/quest_activation.py",
+      "size": 15626,
+      "sha256": "f8f54cb163b009be202657e3700a1ce1b33a53771c024569b31767bf44ea9d8c"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/quest_coordinator.py",
+      "size": 8645,
+      "sha256": "49f36caa4b3279f9e0ba581562c793f4fc82c072b63803fcca67086ab1c59acf"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/quiet-runtime.txt",
+      "size": 2840,
+      "sha256": "5ea9327ac0ed49aaa546e20fa788bf614ff47f54ea06adaf740a9eabbaee935a"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/raid_coordinator.py",
+      "size": 9923,
+      "sha256": "b83f400bed345decc53fe0d118e6c9cc49da48f85f474c24b020a56425dca480"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/raid_loss_policy.py",
+      "size": 1140,
+      "sha256": "18af368a4b658ebedf6e4b6f88f0999037aeb202645ade812c5e2adc08461363"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/raid_recap_recovery.py",
+      "size": 4712,
+      "sha256": "2dedde0faa90d9188be2dd7394c0d9e1daa1413137a97c0f7b8510deffda64ee"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/raid_result_native_text.py",
+      "size": 3279,
+      "sha256": "bdd6004b4234660a102eb936c0bb7d31f3cb05ab3b7f33a546a55a4a16d18572"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/raid_result_report.py",
+      "size": 7678,
+      "sha256": "cf6afd0aa574d4a1d7bb07c07426b17ac80e60749f57dcc0ce275f1213524d91"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/raid_session.py",
+      "size": 6117,
+      "sha256": "f9b43a63702e1585109703416b09de9b2f5e2278735f3038b01f61655a26804b"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/read_local_state.py",
+      "size": 7696,
+      "sha256": "41e9ccdbbf6401a4b76c99319e042c8e3f9b5ed6e0d22bfd86f6c52565e84bda"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/restore_armor.py",
+      "size": 7359,
+      "sha256": "8f860f09cf2e52e4b480276b75d534d041259b7011c89531f420c377cb36a55d"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/restore_lookup_cache.py",
+      "size": 1095,
+      "sha256": "8edfcc765a71bfa7a007eb8f1ed3970cf33b2ba893d15b7a9d6fd975ac108d9c"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/restore_profile.py",
+      "size": 8293,
+      "sha256": "cbbbaab7ccf3ee59a31146f940ce445f202c4362d0aa0cad49f4380e68c17aeb"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/restore_quest_readback.py",
+      "size": 8164,
+      "sha256": "5cd2ef64ea47a03c33f25b339da622caa003caa26241ad5b9d0f4a2b4ae232c3"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/roster_progress.py",
+      "size": 1352,
+      "sha256": "2eb91a736ff32b5baa9f27bd69e302ca66bbb3cdfceb7428cef7bc01dcd94624"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/runtime_dependencies.py",
+      "size": 1563,
+      "sha256": "f13598e99f237fff0e215e43e0e19cbe70fd94aeb006017acf6822c6c6d39ef0"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/runtime_guard.py",
+      "size": 17186,
+      "sha256": "0d4a1445a8e9aa30710f4e57525b2aa9748d79855dc9104b73acd1942b68b1c2"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/runtime_language.py",
+      "size": 3134,
+      "sha256": "cdceb5c89900116658df8ff3352b1500bf187a8586fe2fc8d5af4bf5b87f96fe"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/runtime_layout.py",
+      "size": 840,
+      "sha256": "4834729a191920a62f0dd4919ab73bb2baf7d32fdafdd423aaae5765990f07aa"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/runtime_objects.py",
+      "size": 743,
+      "sha256": "c2dd3bec20501e57ee4d0b85cfefc88d11f947cb0ee8cd4069dc03739e7f733f"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/vendor_coordinator.py",
+      "size": 7665,
+      "sha256": "9f59141feb8eb5003c3bd5dc6bbc0a9f985d7c7f2f25158e259fd81f65d26203"
+    },
+    {
+      "path": "LocalProgress/Runtime-OBT-NoSteam/vendor_rotation.py",
+      "size": 6324,
+      "sha256": "2283ecbfc0675768b8550781bd4ccfc15926663edecb6bf1b1cde8ad718f1ec4"
+    },
+    {
+      "path": "OfflineDiagnostics/game_egress.ps1",
+      "size": 8549,
+      "sha256": "f96456627740bc53fa6404fa892481c09cbb5a6cda6b6f0b7591f135b8a7f4e4"
+    },
+    {
+      "path": "Tools/Debuggers/x64/ChakraCore.dll",
+      "size": 6640032,
+      "sha256": "96376ea321a10bd7cfe3bc4cc49bfdddf02c0028b85ca2330e8a0bc35209f34c"
+    },
+    {
+      "path": "Tools/Debuggers/x64/DbgCredentialProvider.dll",
+      "size": 215384,
+      "sha256": "4cbb8cdc7d62c3762c2540535af3e5f8ec332eed05ebebd656621827606230b1",
+      "assetId": 809380082
+    },
+    {
+      "path": "Tools/Debuggers/x64/DbgModel.dll",
+      "size": 1153384,
+      "sha256": "d1a6d99e7f1ad9e1c7cbcce244b1d41827349e966abd27dfbd4f52812117fd00",
+      "assetId": 809380737
+    },
+    {
+      "path": "Tools/Debuggers/x64/JsProvider.dll",
+      "size": 649584,
+      "sha256": "ad1bf388a7b87e20b13a3622a899df480b74d31c529c0939c33cbd6880b3a967"
+    },
+    {
+      "path": "Tools/Debuggers/x64/NOTICE.txt",
+      "size": 98375,
+      "sha256": "7555a268b31288be052f4f5b0b7d76ef822641efe7b6805d58b792899e6ed5b9"
+    },
+    {
+      "path": "Tools/Debuggers/x64/api-ms-win-core-com-l1-1-0.dll",
+      "size": 26968,
+      "sha256": "db12fa36485a3093c9fae1740d6dbd847543e017865c93c862af3cd6f9c471f9",
+      "assetId": 809379361
+    },
+    {
+      "path": "Tools/Debuggers/x64/api-ms-win-core-errorhandling-l1-1-1.dll",
+      "size": 22872,
+      "sha256": "1886c1826ef043017dccecfbcd485c327bea5099eb7c3b5ee21d2f7fc53844da",
+      "assetId": 809379452
+    },
+    {
+      "path": "Tools/Debuggers/x64/api-ms-win-core-sysinfo-l1-2-0.dll",
+      "size": 22896,
+      "sha256": "142931bb156f6acce48babe921f045203f931982aba7f18c4357719a0f990524",
+      "assetId": 809379579
+    },
+    {
+      "path": "Tools/Debuggers/x64/api-ms-win-downlevel-kernel32-l2-1-0.dll",
+      "size": 16384,
+      "sha256": "23e9d9c37ae5afecdc4b3e8ebd823083efb09c157591ba3da7d476ddfffca47a",
+      "assetId": 809379669
+    },
+    {
+      "path": "Tools/Debuggers/x64/api-ms-win-eventing-provider-l1-1-0.dll",
+      "size": 22888,
+      "sha256": "1506547bd2d8fe7b62924095212cfb2d362a465786715206cece9d9fb12a33e1",
+      "assetId": 809379739
+    },
+    {
+      "path": "Tools/Debuggers/x64/cdb.exe",
+      "size": 178520,
+      "sha256": "bd57d94a425f09ffec51c8be6b0362aea89a2b3cc6bc93ffc083d043d3defd93",
+      "assetId": 809379831
+    },
+    {
+      "path": "Tools/Debuggers/x64/dbgcore.dll",
+      "size": 260456,
+      "sha256": "7c05815fdc8e2eb845c0868ba3b337e3e14ae214080ad6e2e71c7ec755af79be",
+      "assetId": 809379969
+    },
+    {
+      "path": "Tools/Debuggers/x64/dbgeng.dll",
+      "size": 9509264,
+      "sha256": "879dd6c534b27da16f67e5d2f80f4fe07e47075eaab26670a5506224e5fd479d",
+      "assetId": 809380185
+    },
+    {
+      "path": "Tools/Debuggers/x64/dbghelp.dll",
+      "size": 2259288,
+      "sha256": "0b064230aab034fe6a95fdb532d8e4f2f0a23f7a5d6831c1d158145b7d3ec033",
+      "assetId": 809380591
+    },
+    {
+      "path": "Tools/Debuggers/x64/srcsrv.dll",
+      "size": 272728,
+      "sha256": "51901ea06fd95500be16afc3b28b1bce851fd8b039bde840aa3a1ae5a88dda32",
+      "assetId": 809380842
+    },
+    {
+      "path": "Tools/Debuggers/x64/symsrv.dll",
+      "size": 424296,
+      "sha256": "cb2e838c643274b29bd247b588726631d282a7662b844cb53b8470112d58cb96",
+      "assetId": 809380961
+    }
+  ]
+}
