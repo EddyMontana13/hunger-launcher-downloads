@@ -1,0 +1,3 @@
+eq 0x10000140800 0x4c4f43414c585031
+eq 0x10000140808 0 0 0 0
+bu122 Hunger_Win64_Shipping+0x571b43e ".if (poi(0x10000070008) != 4) { g; } .elsif (@rbx != poi(0x10000140818)) { g; } .elsif (@eax == 0) { g; } .else { eq 0x10000140808 poi(0x10000140808)+@eax; eq 0x10000140820 poi(0x10000140820)+1; g; }"

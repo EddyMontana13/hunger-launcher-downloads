@@ -1,0 +1,5 @@
+HUNGER offline launcher update check
+Check date: 2026-11-29
+The launcher uses the existing game folder and does not copy the game.
+This diagnostic file confirms a successful download through the launcher.
+No gameplay, saves or settings are changed by this check.
