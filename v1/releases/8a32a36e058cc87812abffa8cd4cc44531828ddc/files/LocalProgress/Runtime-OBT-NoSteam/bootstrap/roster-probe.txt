@@ -1,0 +1,16 @@
+bc 10 17 18
+r @$t8=0
+bu10 Hunger_Win64_Shipping+0x57a1c30 ".echo LOCAL_PLAY_TO_ROSTER; r @rip=Hunger_Win64_Shipping+0x579fb90; g"
+bu50 Hunger_Win64_Shipping+0x579fbda ".if (@$t8 != 0) { g; } .else { r @$t8=1; r @$t10=@rsp; r @$t11=@$tid; r @$t12=@rbx; r @rcx=@rbx; r @rip=Hunger_Win64_Shipping+0x57a1c45; .echo ROSTER_LOCAL_BOOTSTRAP_BEGIN; g; }"
+bu51 Hunger_Win64_Shipping+0x57a1c4a ".if (@$t8 != 1) { g; } .elsif (@rsp != @$t10) { .echo ROSTER_STACK_MISMATCH; } .elsif (@$tid != @$t11) { .echo ROSTER_THREAD_MISMATCH; } .elsif (@rax == 0) { .echo ROSTER_NO_GAME_INSTANCE; } .else { r @$t9=@rax; r @$t8=2; r @rcx=@rax; r @rip=Hunger_Win64_Shipping+0x558b4a9; g; }"
+bu52 Hunger_Win64_Shipping+0x558b4ae ".if (@$t8 != 2) { g; } .elsif (@rsp != @$t10) { .echo ROSTER_STACK_MISMATCH; } .elsif (poi(@$t9+0x218) == 0) { .echo ROSTER_PLATFORM_FAILED; } .else { r @$t8=3; r @rip=Hunger_Win64_Shipping+0x5641a83; .echo ROSTER_PLATFORM_READY; g; }"
+bu53 Hunger_Win64_Shipping+0x5641a88 ".if (@$t8 != 3) { g; } .elsif (@rsp != @$t10) { .echo ROSTER_STACK_MISMATCH; } .else { r @$t8=4; r @rcx=@$t9; r @dl=1; r @rip=Hunger_Win64_Shipping+0x563b51b; .echo ROSTER_LOCAL_PROVIDER_READY; g; }"
+bu54 Hunger_Win64_Shipping+0x563b520 ".if (@$t8 != 4) { g; } .elsif (@rsp != @$t10) { .echo ROSTER_STACK_MISMATCH; } .elsif (@rbx != @$t12) { .echo ROSTER_WIDGET_MISMATCH; } .else { r @$t8=5; r @rip=Hunger_Win64_Shipping+0x579fbda; .echo ROSTER_RESOURCES_READY; g; }"
+bu55 Hunger_Win64_Shipping+0x57bf680 ".if (@$t8 != 5) { g; } .elsif (@rbx == 0) { .echo ROSTER_BOOTFLOW_CONTROLLER_MISSING; } .else { .echo ROSTER_LOCAL_DATA_READY; r @rip=Hunger_Win64_Shipping+0x57bf817; g; }"
+bu56 Hunger_Win64_Shipping+0x57bfb7b ".if (@$t8 != 5) { g; } .elsif (@rbx == 0) { .echo ROSTER_BOOTFLOW_CONTROLLER_MISSING; } .else { r @rip=Hunger_Win64_Shipping+0x57bfb84; g; }"
+bu57 Hunger_Win64_Shipping+0x57b5382 ".if (@$t8 != 5) { g; } .else { eq @rsi+0x30 0; eq @rsi+0x38 poi(poi(@rbx+0x38)+0x28); eq @rsi+0x40 1; eq @rsi+0x48 0; eq @rsi+0x50 0; eb @rsi+0x58 1; .echo ROSTER_LOCAL_CHARACTER_TILE; dq @rsi+0x30 L5; g; }"
+bu58 Hunger_Win64_Shipping+0x55ec1d0 ".echo ROSTER_SELECTED_CHARACTER; dq @rdx L5; g"
+bu59 Hunger_Win64_Shipping+0x57b0470 ".echo ROSTER_CITY_ENTRY_HELD_FOR_LOCAL_ROUTE; r @rip=Hunger_Win64_Shipping+0x57b17b4; g"
+bu60 Hunger_Win64_Shipping+0x57a6020 ".echo ROSTER_SCREEN_ACTIVATED; g"
+bu61 Hunger_Win64_Shipping+0x57b5412 ".echo ROSTER_TILE_COUNT; dd @rsp+0x38 L1; g"
+.echo ROSTER_PROBE_ARMED

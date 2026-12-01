@@ -1,0 +1,9 @@
+.dvalloc /b 0x0000010000000000 0x1000
+ezu 0x0000010000000000 "/Game/Levels/Chateau/Chateau_p_WP?DL_Lighting_NoonClear?game=/Game/Blueprints/Core/BP_LocalChateauGameMode.BP_LocalChateauGameMode_C"
+du 0x0000010000000000
+bu59 Hunger_Win64_Shipping+0x57b0470 ".if (@$t8 != 5) { r @rip=Hunger_Win64_Shipping+0x57b17b4; g; } .elsif (@$t9 == 0) { .echo LOCAL_CITY_NO_GAME_INSTANCE; } .elsif (poi(0x0000010000000000) != 0x006d00610047002f) { .echo LOCAL_CITY_URL_NOT_READY; } .else { r @$t8=6; r @rcx=@$t9; r @rdx=Hunger_Win64_Shipping+0xa702738; r @rip=Hunger_Win64_Shipping+0x56406a0; .echo ROSTER_LOCAL_CITY_ENTRY; g; }"
+bu62 Hunger_Win64_Shipping+0x563b511 ".if (@$t8 == 6) { r @rdx=0x0000010000000000; .echo ROSTER_CHAUTEAU_URL_SELECTED; }; g"
+
+be 59
+.echo LOCAL_ROSTER_CITY_ROUTE_READY
+g
