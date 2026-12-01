@@ -1,0 +1,79 @@
+"use strict";
+// Installed only by the owning worker after restore. No per-frame breakpoint.
+// All numbers here are checked safe integers; tags must be unnumbered FNames.
+const prestigeOwners = new Map();
+const prestigePage = 0x10000380000;
+function pn(v) { const n=typeof v==="number"?v:v.asNumber(); if(!Number.isSafeInteger(n)||n<0)throw new Error("native integer");return n; }
+function pr(a,s) { return pn(host.memory.readMemoryValues(a,1,s,false)[0]); }
+function preg(n) { return pn(host.currentThread.Registers.User[n]); }
+function pcmd(s) { for(const ignored of host.namespace.Debugger.Utility.Control.ExecuteCommand(s)) {} }
+function ph(n) { return "0x"+pn(n).toString(16); }
+function pret(value) {
+    const sp=preg("rsp"),ip=pr(sp,8);
+    pcmd("r rax="+ph(value)+"; r rip="+ph(ip)+"; r rsp="+ph(sp+8));
+}
+function prestigeConfigure(json) {
+    const x=JSON.parse(json);
+    if(!Number.isInteger(x.id)||x.id<1||x.id>3||!Array.isArray(x.rewards)||x.rewards.length>36)throw new Error("owner config");
+    prestigeOwners.set(x.id,x);return x.id;
+}
+function prestigeReset() { prestigeOwners.clear(); }
+function prestigeConfirm(nonce) {
+    if (!Number.isInteger(nonce) || nonce <= 0 || nonce > 0x7fffffff ||
+        pr(prestigePage,8) !== 0x150525354 || prestigeOwners.size === 0)
+        throw new Error("prestige installation verification");
+    pcmd("eq " + ph(prestigePage+0x18) + " " + ph(nonce));
+    return nonce;
+}
+function prestigeValid(x) {
+    const item=pr(pr(x.base+0xa4b8e30,8)+8*Math.floor(x.index/65536),8)+24*(x.index%65536);
+    return pn(host.currentThread.Id)===x.thread &&
+        pr(item,8)===x.ps && pr(item+16,4)===x.serial && !(pr(item+8,4)&0x10200000) &&
+        pr(0x10000070008,8)===x.phase && pr(0x10000070060,8)===0 &&
+        pr(x.ps+12,4)===x.index && pr(x.ps+24,4)===x.nameLo && pr(x.ps+28,4)===x.nameHi &&
+        pr(x.ps+0x4b0,4)===x.hero && pr(x.ps+0x4b4,4)===0 &&
+        pr(x.pc+0x2b8,8)===x.ps && pr(x.ps+0x418,8)===x.asc &&
+        pr(x.ps+0x4e0,8)===x.handler && pr(x.handler+0xa8,8)===x.ps &&
+        pr(x.handler+0xb0,8)===x.world && pr(pr(x.pc+32,8)+32,8)===x.world &&
+        pr(x.ps+0x4c0,8)===x.xp && pr(x.asc+0xa8,8)===x.ps;
+}
+function prestigeHook(kind) {
+    try {
+        const object=preg(kind===3?"r13":kind===2?"r15":"rcx");
+        for(const x of prestigeOwners.values()) {
+            if(object!==(kind===1?x.pc:x.asc))continue;
+            if(!prestigeValid(x))return;
+            if(kind===3) {
+                // This exact call site builds this ASC's ability menu. Other
+                // uses of UserAccount/GetUserCharacter are never intercepted.
+                const tag=preg("rdx"),dest=preg("r8");
+                const row=pr(tag+4,4)?null:x.roster.find(v=>v[1]===pr(tag,4));
+                if(row)pcmd("eq "+ph(dest)+" "+ph(row[0])+" "+ph(row[1])+"; ed "+ph(dest+16)+" "+ph(row[2])+" "+ph(row[3])+"; eq "+ph(dest+24)+" 0 0");
+                pcmd("r rax="+ph(row?1:0)+"; r rip="+ph(x.base+0x552fffd));return;
+            }
+            if(kind===0) {
+                const sp=preg("rdx"),hp=preg("r8");
+                if(pr(sp+4,4)||pr(hp+4,4)){pret(0);return;}
+                const slot=pr(sp,4),owner=pr(hp,4),level=pr(x.xp+0xf8,4);
+                const row=x.rewards.find(v=>v[0]===slot&&v[1]===owner&&v[2]<=level);
+                pret(row?row[3]:0);return;
+            }
+            if(!x.authority||pr(x.ps+0x170,1)!==3)return;
+            if(kind===2) {
+                // Native setter has already granted/bound/replicated the ability.
+                // Its retired backend request is skipped; normal owner autosave persists it.
+                pcmd("r rip="+ph(x.base+0x55487d3));return;
+            }
+            if(kind!==1)throw new Error("hook kind");
+            if(pr(prestigePage,4)!==0x50525354||pr(prestigePage+4,4)!==1)throw new Error("event page");
+            const mailbox=prestigePage+0x100+(x.id-1)*0x80;
+            const write=pr(mailbox,8),ack=pr(mailbox+8,8);
+            if(write===ack) {
+                const at=mailbox+16;
+                pcmd("eq "+ph(at)+" "+ph(write+1)+" "+ph(x.epoch)+" "+ph(x.pc)+" "+ph(x.ps)+" "+ph(pr(x.xp+0xfc,4))+"; eq "+ph(mailbox)+" "+ph(write+1));
+            }
+            // Never fall through to the no-op backend or block the game thread.
+            pret(0);return;
+        }
+    } catch(e) { host.diagnostics.debugLog("PRESTIGE_GUARD "+String(e)+"\n"); }
+}
