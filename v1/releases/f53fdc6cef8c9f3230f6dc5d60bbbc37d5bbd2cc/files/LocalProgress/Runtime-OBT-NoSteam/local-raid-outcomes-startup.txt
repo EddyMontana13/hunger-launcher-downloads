@@ -1,0 +1,5 @@
+.dvalloc /b 0x10000120000 0x1000
+eq 0x10000120000 0x524149444f555443
+bu130 Hunger_Win64_Shipping+0x551a860 ".if (poi(0x10000120008) != 1) { g; } .elsif (poi(0x10000070008) != 4) { g; } .elsif (@r14 != poi(0x10000120010)) { g; } .elsif (poi(0x10000010020) == 0) { g; } .elsif (@r14 != poi(poi(0x10000010020)+0xa8)) { g; } .else { eq 0x10000120008 0; eq 0x10000120018 1; eq 0x10000120020 @r14; eq 0x10000120028 @$tid; bd 130 131; .echo LOCAL_NATIVE_EXTRACTION_CAPTURE_READY; }"
+bu131 Hunger_Win64_Shipping+0x56cb0f0 ".if (poi(0x10000120008) != 1) { g; } .elsif (poi(0x10000070008) != 4) { g; } .elsif (@rcx != poi(0x10000070088)) { g; } .elsif (poi(@rcx+0x2b8) != poi(0x10000120010)) { g; } .elsif (poi(0x10000010020) == 0) { g; } .elsif (poi(poi(0x10000010020)+0xa8) != poi(0x10000120010)) { g; } .elsif (by(poi(@rcx+0x2b8)+0x478) != 0) { g; } .else { eq 0x10000120008 0; eq 0x10000120018 2; eq 0x10000120020 poi(@rcx+0x2b8); eq 0x10000120028 @$tid; bd 130 131; .echo LOCAL_NATIVE_RAID_DEATH_REQUIRES_TAG_VALIDATION; }"
+bd 130 131
