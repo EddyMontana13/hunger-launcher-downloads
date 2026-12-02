@@ -1,0 +1,44 @@
+"use strict";
+// One infrequent RPC-entry breakpoint; no tick/inventory-opening hooks.
+const mrPage=0x100003c0000;
+let mrOwner=null;
+function mrNumber(x) { const v=typeof x==="number"?x:x.asNumber(); if(!Number.isSafeInteger(v)||v<0)throw new Error("unsafe integer");return v; }
+function mrRead(a,s) {return mrNumber(host.memory.readMemoryValues(a,1,s,false)[0]);}
+function mrReg(n) {return mrNumber(host.currentThread.Registers.User[n]);}
+function mrHex(x) {return "0x"+mrNumber(x).toString(16);}
+function mrCommand(s) {for(const ignored of host.namespace.Debugger.Utility.Control.ExecuteCommand(s)) {}}
+function masteryResetConfigure(json) {mrOwner=JSON.parse(json);}
+function mrStamp(x) {
+    const entry=mrRead(mrRead(mrOwner.base+0xa4b8e30,8)+8*Math.floor(x[1]/65536),8)+24*(x[1]%65536);
+    return mrRead(entry,8)===x[0] && mrRead(entry+16,4)===x[2] && !(mrRead(entry+8,4)&0x10200000) && mrRead(x[0]+12,4)===x[1];
+}
+function masteryResetHook() {
+    try {
+        const x=mrOwner;
+        if(!x||mrReg("rcx")!==x.mastery||mrNumber(host.currentThread.Id)!==x.thread)return;
+        if(mrRead(0x10000070008,8)!==4||mrRead(0x10000070060,8)!==0||mrRead(x.driver,8)!==0)return;
+        if(!x.stamps.every(mrStamp))return;
+        if(mrRead(x.ps+0x400,8)!==x.mastery||mrRead(x.mastery+0xa8,8)!==x.ps||
+           (mrRead(x.mastery+0xb0,8)!==0&&mrRead(x.mastery+0xb0,8)!==x.world)||mrRead(x.handler+0xb0,8)!==x.world||
+           mrRead(x.handler+0xa8,8)!==x.ps||mrRead(x.ps+0x4e0,8)!==x.handler||
+           mrRead(x.pc+0x2b8,8)!==x.ps||mrRead(x.ps+0x328,8)!==x.pawn||
+           mrRead(x.pawn+0xbd8,8)!==x.stash||mrRead(x.stash+0xa8,8)!==x.pawn||
+           mrRead(x.ps+0x170,1)!==3||mrRead(x.pawn+0x170,1)!==3||
+           mrRead(x.mastery+0x7c8,1)!==1)return;
+        if(mrRead(mrPage,4)!==1||mrRead(mrPage+4,4)!==0x4d525354)throw new Error("mailbox identity");
+        const sequence=mrRead(mrPage+8,8),ack=mrRead(mrPage+16,8);
+        if(sequence===ack) {
+            mrCommand("eq "+mrHex(mrPage+24)+" "+mrHex(sequence+1)+" "+mrHex(x.epoch)+" "+mrHex(x.ps)+" "+mrHex(x.mastery)+" "+mrHex(mrRead(x.mastery+0xe0,4))+"; eq "+mrHex(mrPage+8)+" "+mrHex(sequence+1));
+        }
+        // Execute a real RET at the original function entry; preserve the stack.
+        mrCommand("r rip="+mrHex(x.base+0x11af040));
+    } catch(e) {host.diagnostics.debugLog("MASTERY_RESET_GUARD "+String(e)+"\n");}
+}
+
+function masteryResetConfirm(nonce,epoch) {
+    if(!Number.isInteger(nonce)||nonce<=0||nonce>0x7fffffff||!mrOwner||mrOwner.epoch!==epoch||
+       mrRead(mrPage,4)!==1||mrRead(mrPage+4,4)!==0x4d525354||mrRead(mrPage+64,8)!==epoch)
+        throw new Error("mastery reset installation verification");
+    mrCommand("eq "+mrHex(mrPage+72)+" "+mrHex(nonce));
+    return nonce;
+}

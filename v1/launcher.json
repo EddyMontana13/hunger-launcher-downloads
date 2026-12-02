@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "2026.12.1.1",
-  "size": 66871635,
-  "sha256": "37f7a70a1783a79ea05337bee2c9a26d933e4543b7f54422ff029f567012d483",
+  "version": "2026.12.2.1",
+  "size": 66874707,
+  "sha256": "72a53d3b39733d6a9411c47f428c64154cd820fefe71aeea10f6fe3a5ca3b50c",
   "parts": [
     {
       "size": 8388608,
-      "sha256": "43eea5a33c6c866af0e994f833117969bba675b14e4163e98be1a1f93961c9be"
+      "sha256": "e7c7e2f1ce7721c48f2f27c3dee9852fab8a4cf7d08763f830113de0b7bdc26e"
     },
     {
-      "size": 5267240,
-      "sha256": "d4101de013f5ae7b66d0a644f9adb10f5ae52e9d82603aa6e9096d936a2a6759"
+      "size": 5270312,
+      "sha256": "1cb8f906a82495c000b6c2f6a938eed7d7145ab8ef2239f4e9d868bc9b810627"
     },
     {
       "size": 1439549,
@@ -86,7 +86,7 @@
     },
     {
       "size": 392449,
-      "sha256": "f9db79198b70b37ea2ca1ae7065cdf8db3de5d5b7a53d0d26d6fd5b0f8dc674f"
+      "sha256": "5ba8f5005761e8397ce9a6f3cdfa0353ac80d5ef25ef6a477d4782bb02cbd070"
     }
   ]
 }

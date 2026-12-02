@@ -1,0 +1,1 @@
+bu110 Hunger_Win64_Shipping+0x5746ed0 ".catch { .if ((@$t8 == 6) & (poi(0x10000070008) == 4)) { .if (poi(0x10000010020) != 0) { .if (poi(@rbx+0xa8) == poi(poi(poi(0x10000010020)+0xb0)+0x1b0)) { r @rip=Hunger_Win64_Shipping+0x5747102; }; }; }; }; g"
