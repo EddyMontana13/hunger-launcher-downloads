@@ -1,0 +1,3 @@
+.dvalloc /b 0x10000130000 0x1000
+eq 0x10000130000 0x5155455354525744 0
+bu140 Hunger_Win64_Shipping+0x5723050 ".if ((@$t8 == 6) & (poi(0x10000070008) == 4)) { .if (poi(0x10000010020) != 0) { .if (@r15 == poi(poi(0x10000010020)+0x220)) { .if (poi(0x10000130008) == 0) { eq 0x10000130010 @rdi; eq 0x10000130018 poi(0x10000010020); eq 0x10000130020 @r15; eq 0x10000130008 1; .echo LOCAL_QUEST_REWARD_REQUESTED; } .else { g; }; } .else { g; }; } .else { g; }; } .else { g; }"
