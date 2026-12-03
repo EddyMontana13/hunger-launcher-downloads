@@ -1,0 +1,11 @@
+.dvalloc /b 0x10000010000 0x2000
+eq 0x10000010000 0x5155455354505242
+.dvalloc /b 0x10000070000 0x40000
+eq 0x10000070000 0x50524f46494c4531
+eq 0x10000070008 0xa
+sxd -c2 ".echo OBT_UNHANDLED_AV; .exr -1; .ecxr; k 16; gn" av
+bu103 Hunger_Win64_Shipping+0x56e237e ".if (poi(0x10000070008) != 0xa) { g; } .elsif (@$t8 != 6) { g; } .elsif (poi(@rdi) != Hunger_Win64_Shipping+0x8ec5490) { g; } .elsif (poi(@rdi+0x2b8) == 0) { g; } .elsif (poi(poi(@rdi+0x2b8)+0x328) == 0) { g; } .elsif (poi(poi(@rdi+0x2b8)+0x4e8) == 0) { g; } .elsif ((poi(0x10000070060) == 2) & (poi(poi(@rdi+0x2b8)+0x4e8) == poi(0x10000070028))) { g; } .else { eq 0x10000010020 poi(poi(@rdi+0x2b8)+0x4e8); eq 0x10000070028 poi(0x10000010020); eq 0x10000070088 @rdi; eq 0x10000070018 @rsp; eq 0x10000070020 @$tid; eq 0x10000070008 1; bd 103; .echo PROFILE_WAITING_FOR_VALIDATED_FILE; }"
+bu6 Hunger_Win64_Shipping+0x13149e0 ".if (poi(0x10000070008) == 4) { eq 0x10000070008 5; .echo PROFILE_EXIT_SAVE_REQUEST; } .else { g; }"
+bu68 Hunger_Win64_Shipping+0x570d98a ".if (poi(0x10000010008) != 2) { g; } .elsif (@rbx != poi(0x10000010020)) { g; } .elsif (@rax != 0) { g; } .else { .echo LOCAL_QUEST_SUBSYSTEM_UNAVAILABLE; r @rsi=poi(@rsp+0x48); r @rip=Hunger_Win64_Shipping+0x570dacf; g; }"
+.echo PROFILE_STARTUP_WAIT_ARMED
+bu105 Hunger_Win64_Shipping+0x56cefd0 ".if (poi(0x10000070008) != 4) { g; } .elsif (@rcx != poi(0x10000070088)) { g; } .else { eq 0x10000070008 7; .echo PROFILE_LEAVE_CHARACTER_SAVE_REQUEST; }"
