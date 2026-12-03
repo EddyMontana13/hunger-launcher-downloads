@@ -1,0 +1,8 @@
+.dvalloc /b 0x100000c0000 0x1000
+eq 0x100000c0000 0x4c4f43414c4d454e
+bu10 Hunger_Win64_Shipping+0x57a1c30 ".if (poi(@rcx+0x4b0) == 0) { .echo LOCAL_MENU_SWITCHER_MISSING; } .elsif (poi(@rcx+0x4c8) == 0) { .echo LOCAL_MENU_CONTENT_MISSING; } .else { .if (@$t8 == 6) { r @$t8=0; eq 0x10000070008 0xa; eq 0x10000010008 0; eq 0x10000010020 0; eq 0x10000010300 0; eq 0x10000010400 0; be 103; .echo LOCAL_MENU_REENTRY_ARMED; }; eq 0x100000c0020 @rcx; eq 0x100000c0008 1; r @rdx=poi(@rcx+0x4c8); r @rcx=poi(@rcx+0x4b0); r @rip=poi(poi(@rcx)+0x338); .echo LOCAL_CONTINUE_SHOWS_MAIN_MENU; g; }"
+bu102 Hunger_Win64_Shipping+0x579fb90 ".if (@rcx == poi(0x100000c0020)) { .if (@$t8 == 6) { r @$t8=0; eq 0x10000070008 0xa; eq 0x10000010008 0; eq 0x10000010020 0; eq 0x10000010300 0; eq 0x10000010400 0; be 103; .echo LOCAL_MENU_REENTRY_ARMED; }; eq 0x100000c0008 2; .echo LOCAL_MAIN_MENU_PLAY_CLICKED; }; g"
+$$ Replace the inherited logging-only tutorial breakpoint; the tutorial widget is not the main-menu widget.
+bc 11
+bu11 Hunger_Win64_Shipping+0x57a1820 ".if (poi(0x100000c0000) != 0x4c4f43414c4d454e) { g; } .elsif (poi(0x100000c0008) != 1) { g; } .elsif (@$t8 != 0) { g; } .elsif (poi(0x100000c0020) == 0) { .echo LOCAL_TUTORIAL_FALLBACK_MENU_MISSING; } .elsif (poi(poi(0x100000c0020)+0x4b0) == 0) { .echo LOCAL_TUTORIAL_FALLBACK_SWITCHER_MISSING; } .elsif (poi(poi(0x100000c0020)+0x4c8) == 0) { .echo LOCAL_TUTORIAL_FALLBACK_CONTENT_MISSING; } .else { r @rcx=poi(0x100000c0020); r @rip=Hunger_Win64_Shipping+0x579fb90; .echo LOCAL_TUTORIAL_FALLBACK_TO_ROSTER; g; }"
+.echo LOCAL_MAIN_MENU_FLOW_ARMED

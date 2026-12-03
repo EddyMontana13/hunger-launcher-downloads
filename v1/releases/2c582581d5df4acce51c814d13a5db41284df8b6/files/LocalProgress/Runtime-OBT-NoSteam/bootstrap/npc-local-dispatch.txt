@@ -1,0 +1,9 @@
+r @$t14=0
+r @$t15=0
+r @$t16=0
+r @$t18=0
+r @$t19=0
+bu30 Hunger_Win64_Shipping+0x5699197 "r @$t14=@rdx; r @$t15=@r14; r @$t16=@rbp; r @$t19=@$tid; g"
+bu35 Hunger_Win64_Shipping+0x569f72e "r @$t18=poi(Hunger_Win64_Shipping+0xa6f4ba0); .if (@$t14 == 0) { g; } .elsif (@$t18 == 0) { g; } .elsif (@$tid != @$t19) { g; } .elsif (@rdi != @$t15) { g; } .elsif (@rbp != @$t16) { g; } .elsif (poi(@$t14+0x10) == 0) { g; } .elsif (dwo(poi(@$t14+0x10)+0x38) < dwo(@$t18+0x38)) { g; } .elsif (poi(poi(poi(@$t14+0x10)+0x30)+8*dwo(@$t18+0x38)) != @$t18+0x30) { g; } .else { .echo LOCAL_CHATEAU_NPC_DISPATCH; r @rip=Hunger_Win64_Shipping+0x569f734; g; }"
+be 30 35
+bu46 Hunger_Win64_Shipping+0x572af88 ".if (poi(@rsp+0x38) != Hunger_Win64_Shipping+0x56db596) { g; } .elsif (@rdi != 0) { g; } .elsif (dwo(@rbx+8) != 0) { g; } .elsif (@$tid != @$t19) { g; } .elsif (@$t14 == 0) { g; } .elsif (@$t18 == 0) { g; } .elsif (dwo(poi(@$t14+0x10)+0x38) < dwo(@$t18+0x38)) { g; } .elsif (poi(poi(poi(@$t14+0x10)+0x30)+8*dwo(@$t18+0x38)) != @$t18+0x30) { g; } .else { .echo LOCAL_NPC_EMPTY_QUEST_REQUIREMENTS; r @al=1; g; }"
