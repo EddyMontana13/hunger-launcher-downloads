@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "2026.12.3.2",
-  "size": 66875731,
-  "sha256": "26b5b5fe0dd7e6e193f3a3c5ba3743ed6b32e8911fd108748395976b682dc1de",
+  "version": "2026.12.6.1",
+  "size": 66876243,
+  "sha256": "9bea5065d627021f351205373093425c3b9fddabbdcc0f8cf821f4916d6b3823",
   "parts": [
     {
       "size": 8388608,
-      "sha256": "680f9b902846a0a9aa764f6fbb25f43185882871b869fc75b8745a9480153d46"
+      "sha256": "859eb5e4349bf2e4fea16476d1c1be529b8facf91049176a27cf10b19377e90f"
     },
     {
-      "size": 5271336,
-      "sha256": "e77ccacf20cd022083c7035cb06d95cf7d0b42b2ce3d5b8a1a6399699f77bb0d"
+      "size": 5271848,
+      "sha256": "79beb1cb96228660a543626dd0f3fbec1df94d3f422c386720d6dbfde27a5d05"
     },
     {
       "size": 1439549,
@@ -86,7 +86,7 @@
     },
     {
       "size": 392449,
-      "sha256": "22b487ac7348639ae1ede59aa714f44c8a05bea4b715cabd713396248a8e090d"
+      "sha256": "8a5124cb1f381261a6285f285f2e6bf95750dc106cbc219717c07aaa0e5312d5"
     }
   ]
 }
